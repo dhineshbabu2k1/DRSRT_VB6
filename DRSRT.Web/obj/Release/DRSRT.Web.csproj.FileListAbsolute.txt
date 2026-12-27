@@ -1,0 +1,11 @@
+C:\Temp\DRSRT_Project\DRSRT.Web\bin\DRSRT.Web.dll
+C:\Temp\DRSRT_Project\DRSRT.Web\bin\DRSRT.Web.pdb
+C:\Temp\DRSRT_Project\DRSRT.Web\bin\mscorlib.dll
+C:\Temp\DRSRT_Project\DRSRT.Web\bin\normidna.nlp
+C:\Temp\DRSRT_Project\DRSRT.Web\bin\normnfc.nlp
+C:\Temp\DRSRT_Project\DRSRT.Web\bin\normnfd.nlp
+C:\Temp\DRSRT_Project\DRSRT.Web\bin\normnfkc.nlp
+C:\Temp\DRSRT_Project\DRSRT.Web\bin\normnfkd.nlp
+C:\Temp\DRSRT_Project\DRSRT.Web\obj\Release\DRSRT.Web.csprojResolveAssemblyReference.cache
+C:\Temp\DRSRT_Project\DRSRT.Web\obj\Release\DRSRT.Web.dll
+C:\Temp\DRSRT_Project\DRSRT.Web\obj\Release\DRSRT.Web.pdb

@@ -1,0 +1,26 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="DRSRT.Web.SiteMaster" EnableViewState="false" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DRSRT Enterprise</title>
+    <link rel="stylesheet" href="Content/app.css" />
+    <script src="Scripts/app.js"></script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">DRSRT</div>
+        <nav class="nav">
+            <a href="Default.aspx">Dashboard</a>
+            <a href="Master.aspx">Master</a>
+            <a href="Transactions.aspx">Transactions</a>
+            <a href="javascript:void(0)" onclick="DRSRT.logout()">Logout</a>
+        </nav>
+    </header>
+    <main class="container">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </main>
+</body>
+</html>
